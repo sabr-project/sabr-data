@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "data_version": 2,
+ "published_at": "2026-12-19T18:53:30Z",
+ "notes": "Initial curated release",
+ "counts": {
+  "tools": 348,
+  "categories": 26,
+  "intents": 30
+ },
+ "files": {
+  "catalog": {
+   "path": "catalog.json",
+   "gzip": "catalog.json.gz",
+   "sha256": "884851efc950e1105597a9c355f1278a197b25df869cb205bf4bcfe0ca4f65cb",
+   "bytes": 747668,
+   "gzip_sha256": "d767ff549ff26ae683ffa1b23b1e83619815384748f174663548e58a5e90684f",
+   "gzip_bytes": 126201
+  }
+ }
+}

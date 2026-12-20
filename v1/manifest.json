@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "data_version": 2,
- "published_at": "2026-12-19T18:53:30Z",
- "notes": "Initial curated release",
+ "data_version": 3,
+ "published_at": "2026-12-20T19:22:35Z",
+ "notes": "Catalogue update: Instinct and Muse added",
  "counts": {
-  "tools": 348,
+  "tools": 350,
   "categories": 26,
   "intents": 30
  },
@@ -12,10 +12,10 @@
   "catalog": {
    "path": "catalog.json",
    "gzip": "catalog.json.gz",
-   "sha256": "884851efc950e1105597a9c355f1278a197b25df869cb205bf4bcfe0ca4f65cb",
-   "bytes": 747668,
-   "gzip_sha256": "d767ff549ff26ae683ffa1b23b1e83619815384748f174663548e58a5e90684f",
-   "gzip_bytes": 126201
+   "sha256": "3071d3f66a6a0b892568c7342afe65d4fa9bdac723cf9cd9f9b317d8189c0333",
+   "bytes": 754003,
+   "gzip_sha256": "b64b78791f10c14bb89d195d7d68660229a99ef241137f484701840956ca3988",
+   "gzip_bytes": 127804
   }
  }
 }

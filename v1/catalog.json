@@ -853,7 +853,7 @@
    ]
   }
  ],
- "data_version": 2,
+ "data_version": 3,
  "intents": [
   {
    "boost": 8,
@@ -1756,8 +1756,8 @@
    }
   }
  ],
- "notes": "Initial curated release",
- "published_at": "2026-12-19T18:53:30Z",
+ "notes": "Catalogue update: Instinct and Muse added",
+ "published_at": "2026-12-20T19:22:35Z",
  "schema": 1,
  "tools": [
   {
@@ -13384,6 +13384,100 @@
    "website": "https://insilico.com/"
   },
   {
+   "added_at": "2026-12-20",
+   "aliases": [
+    "instinct ai",
+    "instinct.com"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "chat-assistants"
+   ],
+   "company": "Spear Street Technology",
+   "country": "US",
+   "description": {
+    "ar": "إنستنكت من Spear Street Technology بلا واجهة جديدة: تراسله أو تتصل به، فيعمل كما يعمل الإنسان مستخدمًا هاتفًا وحاسوبًا ليطلب مشتريات أو يحجز سفرًا أو يرسل زهورًا أو يحجز ملعبًا، ويسألك عمّا يحتاج موافقتك مثل تسجيل الدخول أو حفظ كلمة مرور، داخل المحادثة نفسها.",
+    "en": "Instinct, from Spear Street Technology, adds no new interface: you message it or call it, and it works the way a person would, using a phone and a computer to order groceries, book travel, send flowers or reserve a court. Actions that need your consent, such as a login or saving a password, are asked for inside the conversation."
+   },
+   "featured": false,
+   "id": "instinct",
+   "keywords": {
+    "ar": [
+     "مساعد شخصي",
+     "وكيل",
+     "محادثة",
+     "صوت"
+    ],
+    "en": [
+     "personal assistant",
+     "agent",
+     "messaging",
+     "voice",
+     "مساعد"
+    ]
+   },
+   "last_reviewed": "2026-12-20",
+   "logo_url": "https://www.google.com/s2/favicons?domain=instinct.com&sz=128",
+   "name": {
+    "ar": "إنستنكت",
+    "en": "Instinct"
+   },
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-20",
+    "confidence": "reported",
+    "free_plan": {
+     "ar": "لا توجد رسوم معلنة؛ والتطبيق مجاني في App Store وGoogle Play.",
+     "en": "No fee is published; the app is listed free on the App Store and Google Play."
+    },
+    "model": "free",
+    "note": {
+     "ar": "لا توجد قائمة أسعار منشورة؛ وتحتفظ الشروط بحق فرض رسوم لاحقًا مع إشعار مسبق.",
+     "en": "No price list is published; the terms reserve the right to introduce fees later with notice."
+    },
+    "source": "https://instinct.com/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://instinct.com/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "general-assistant"
+   ],
+   "summary": {
+    "ar": "مساعد شخصي تراسله أو تتصل به، يستخدم هاتفًا وحاسوبًا لإنجاز المهمة.",
+    "en": "A personal assistant you text or call, which uses a phone and a computer to finish the task."
+   },
+   "updated_at": "2026-12-20",
+   "use_cases": {
+    "ar": [
+     "طلب مشتريات",
+     "حجز سفر",
+     "إرسال زهور"
+    ],
+    "en": [
+     "Order groceries",
+     "Book travel",
+     "Send flowers"
+    ]
+   },
+   "use_url": "https://instinct.com/",
+   "verification": {
+    "checked_at": "2026-12-20",
+    "final_url": "https://instinct.com/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://instinct.com/"
+  },
+  {
    "added_at": "2026-12-19",
    "aliases": [
     "intercom fin"
@@ -18315,6 +18409,101 @@
     "status": "url_verified"
    },
    "website": "https://murf.ai/"
+  },
+  {
+   "added_at": "2026-12-20",
+   "aliases": [
+    "muse from meta",
+    "meta muse",
+    "muse.ai"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "chat-assistants"
+   ],
+   "company": "Meta",
+   "country": "US",
+   "description": {
+    "ar": "ميوز وكيل شخصي من ميتا: تعطيه هدفًا فيتابعه حتى النهاية، من ترتيب البريد وحجز المطاعم والتسوق وإدارة التقويم. ولكل مستخدم جهاز Muse Secure VM، وهو حاسوب لينكس معزول ودائم مع متصفح، والأفعال مثل إرسال البريد تنتظر موافقتك. يعمل في المتصفح وعلى iOS وأندرويد وmacOS وWindows وداخل واتساب.",
+    "en": "Muse is Meta's personal AI agent. You give it a goal and it follows through: sorting email, booking reservations, shopping, managing a calendar. Each user gets a Muse Secure VM, a persistent isolated Linux computer with a browser, and actions such as sending mail wait for your approval. It runs in the browser, on iOS and Android, on macOS and Windows, and inside WhatsApp."
+   },
+   "featured": false,
+   "id": "muse",
+   "keywords": {
+    "ar": [
+     "وكيل شخصي",
+     "مساعد",
+     "أتمتة"
+    ],
+    "en": [
+     "personal agent",
+     "assistant",
+     "automation",
+     "وكيل"
+    ]
+   },
+   "last_reviewed": "2026-12-20",
+   "logo_url": "https://www.google.com/s2/favicons?domain=muse.ai&sz=128",
+   "name": {
+    "ar": "ميوز",
+    "en": "Muse"
+   },
+   "platforms": [
+    "web",
+    "ios",
+    "android",
+    "macos",
+    "windows"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-20",
+    "confidence": "reported",
+    "free_plan": {
+     "ar": "مجاني بحدّ استخدام أسبوعي، والاشتراك المدفوع يزيد الاستخدام.",
+     "en": "Free with a weekly usage limit; a paid subscription adds usage."
+    },
+    "model": "freemium",
+    "note": {
+     "ar": "تذكر ميتا خطة مجانية بحدّ استخدام، واشتراكات مدفوعة لاستخدام إضافي.",
+     "en": "Meta documents a free tier with a usage limit and paid subscriptions for extra usage."
+    },
+    "source": "https://muse.ai/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://muse.ai/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "general-assistant"
+   ],
+   "summary": {
+    "ar": "وكيل شخصي من ميتا للبريد والتقويم والحجوزات والتسوق، وله حاسوب سحابي خاص.",
+    "en": "Meta's personal AI agent for email, calendar, bookings and shopping, with its own cloud computer."
+   },
+   "updated_at": "2026-12-20",
+   "use_cases": {
+    "ar": [
+     "ترتيب البريد",
+     "حجز مطعم",
+     "تخطيط أسبوع"
+    ],
+    "en": [
+     "Sort an inbox",
+     "Book a reservation",
+     "Plan a week"
+    ]
+   },
+   "use_url": "https://muse.ai/",
+   "verification": {
+    "checked_at": "2026-12-20",
+    "final_url": "https://muse.ai/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://muse.ai/"
   },
   {
    "added_at": "2026-12-19",

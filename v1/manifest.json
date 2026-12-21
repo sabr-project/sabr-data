@@ -17,5 +17,10 @@
    "gzip_sha256": "b64b78791f10c14bb89d195d7d68660229a99ef241137f484701840956ca3988",
    "gzip_bytes": 127804
   }
+ },
+ "signature": {
+  "alg": "ed25519",
+  "key_id": "sabr-catalog-2026",
+  "value": "b8yOVM4v53aymp0tmI7G9QMNAjikfy4fk31FeS6dOiR50/cCuaAAcL5UITgzjHGr8stB+hq/NG8fXIWGdoQeDQ=="
  }
 }

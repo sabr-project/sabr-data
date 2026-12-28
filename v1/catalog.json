@@ -853,7 +853,7 @@
    ]
   }
  ],
- "data_version": 3,
+ "data_version": 4,
  "intents": [
   {
    "boost": 8,
@@ -1756,8 +1756,8 @@
    }
   }
  ],
- "notes": "Catalogue update: Instinct and Muse added",
- "published_at": "2026-12-20T19:22:35Z",
+ "notes": "385 records, 34 new tools: coding agents, assistants, productivity, image/video/games, design, dev tools, data, security, health, education",
+ "published_at": "2026-12-28T20:13:38Z",
  "schema": 1,
  "tools": [
   {
@@ -2355,6 +2355,98 @@
    "website": "https://www.adcreative.ai/"
   },
   {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Express",
+    "إكسبريس"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "design",
+    "marketing"
+   ],
+   "company": "Adobe",
+   "country": "US",
+   "description": {
+    "ar": "أدوبي إكسبريس تطبيق سريع وسهل لإنشاء أي شيء: منشورات اجتماعية وصور وفيديوهات ومطبوعات وغيرها، مع ميزات ذكاء اصطناعي داخل منظومة أدوبي للتصميم.",
+    "en": "Adobe Express is the quick and easy create-anything app: make social posts, images, videos, flyers and more, with AI features inside Adobe's design ecosystem."
+   },
+   "featured": false,
+   "id": "adobe-express",
+   "keywords": {
+    "ar": [
+     "تصميم",
+     "منشورات اجتماعية",
+     "قوالب",
+     "فيديو"
+    ],
+    "en": [
+     "design",
+     "social posts",
+     "templates",
+     "video"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=www.adobe.com&sz=128",
+   "name": {
+    "ar": "أدوبي إكسبريس",
+    "en": "Adobe Express"
+   },
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "freemium",
+    "note": {
+     "ar": "خطة مجانية وخطة مدفوعة، مع تجربة مجانية للخطة المدفوعة.",
+     "en": "Free and premium plans, with a free trial on the paid plan."
+    },
+    "source": "https://www.adobe.com/express/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://www.adobe.com/express/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "graphics",
+    "social"
+   ],
+   "summary": {
+    "ar": "تطبيق أدوبي السريع لمنشورات وصور وفيديوهات ومطبوعات متوافقة مع الهوية.",
+    "en": "Adobe's quick app for on-brand social posts, images, videos and flyers."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "إنشاء منشورات ومنشورات مطبوعة",
+     "إنتاج محتوى متوافق مع الهوية بسرعة",
+     "تحرير صور وفيديوهات قصيرة"
+    ],
+    "en": [
+     "Make social posts and flyers",
+     "Create on-brand content quickly",
+     "Edit photos and short videos"
+    ]
+   },
+   "use_url": "https://www.adobe.com/express/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://www.adobe.com/express/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://www.adobe.com/express/"
+  },
+  {
    "added_at": "2026-12-19",
    "aliases": [
     "ai21labs"
@@ -2524,6 +2616,188 @@
     "status": "url_verified"
    },
    "website": "https://aider.chat/"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Aikido",
+    "أيكيدو"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "security"
+   ],
+   "company": "Aikido Security",
+   "country": "BE",
+   "description": {
+    "ar": "أيكيدو يقدم أمنًا مستمرًا ومستقلًا يعيد المطورين إلى البناء: تغطية للكود والسحابة ووقت التشغيل، مع معاينة إصلاح تلقائي لثغرات مثل حقن SQL، ويقول الموقع إن أكثر من 200 ألف فريق يستخدمه.",
+    "en": "Aikido provides continuous, autonomous security that gets developers back to building: code, cloud and runtime coverage with autofix previews for vulnerabilities such as SQL injection, used by more than 200k teams according to the site."
+   },
+   "featured": false,
+   "id": "aikido-security",
+   "keywords": {
+    "ar": [
+     "أمن التطبيقات",
+     "فحص الكود",
+     "ثغرات",
+     "إصلاح تلقائي"
+    ],
+    "en": [
+     "AppSec",
+     "code scanning",
+     "vulnerabilities",
+     "autofix"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=www.aikido.dev&sz=128",
+   "name": {
+    "ar": "أيكيدو سيكيوريتي",
+    "en": "Aikido Security"
+   },
+   "platforms": [
+    "web",
+    "api"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "freemium",
+    "note": {
+     "ar": "يعرض الموقع بداية مجانية وخططًا مدفوعة.",
+     "en": "The site offers a free start and paid plans."
+    },
+    "source": "https://www.aikido.dev/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://www.aikido.dev/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "code-security"
+   ],
+   "summary": {
+    "ar": "أمن مستمر ومستقل لكل ما يبنيه المطورون ويشغّلونه.",
+    "en": "Continuous, autonomous security for everything developers build and run."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "فحص الكود والسحابة باستمرار",
+     "الحصول على إصلاحات مقترحة للثغرات",
+     "تغطية الأمن أثناء البناء والنشر والتشغيل"
+    ],
+    "en": [
+     "Scan code and cloud continuously",
+     "Get autofix suggestions for vulnerabilities",
+     "Cover build, ship and runtime security"
+    ]
+   },
+   "use_url": "https://www.aikido.dev/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://www.aikido.dev/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://www.aikido.dev/"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Airtable AI",
+    "إيرتيبل"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "productivity",
+    "data-analysis"
+   ],
+   "company": "Airtable",
+   "country": "US",
+   "description": {
+    "ar": "إيرتيبل مساحة عمل لبناء سير عمل وتطبيقات ووكلاء ذكاء اصطناعي جاهزة للمؤسسات: تجمع الفرق وبياناتها في مكان واحد دون حاجة إلى كود.",
+    "en": "Airtable is a workspace for building enterprise-ready AI workflows, apps and agents: it connects teams and their data in one place with no code required."
+   },
+   "featured": false,
+   "id": "airtable",
+   "keywords": {
+    "ar": [
+     "بدون كود",
+     "سير عمل",
+     "تطبيقات",
+     "وكلاء"
+    ],
+    "en": [
+     "no-code",
+     "workflows",
+     "apps",
+     "agents"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=www.airtable.com&sz=128",
+   "name": {
+    "ar": "إيرتيبل",
+    "en": "Airtable"
+   },
+   "platforms": [
+    "web",
+    "ios",
+    "android",
+    "api"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "freemium",
+    "note": {
+     "ar": "خطة Free تُبقي كل المستخدمين بلا مقابل، وخطط Team وBusiness المدفوعة تُحسب لكل مقعد.",
+     "en": "A Free plan keeps all users free; paid Team and Business plans are charged per seat."
+    },
+    "source": "https://www.airtable.com/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://www.airtable.com/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "tasks",
+    "analysis"
+   ],
+   "summary": {
+    "ar": "بناء سير عمل وتطبيقات ووكلاء ذكاء اصطناعي على بيانات فريقك بلا كود.",
+    "en": "Build AI workflows, apps and agents on your team's data, without code."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "بناء سير عمل ذكي بلا كود",
+     "توحيد بيانات الفريق في مساحة واحدة",
+     "إنشاء تطبيقات ووكلاء على بياناتك"
+    ],
+    "en": [
+     "Build AI workflows without code",
+     "Unify team data in one workspace",
+     "Create apps and agents on your data"
+    ]
+   },
+   "use_url": "https://www.airtable.com/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://www.airtable.com/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://www.airtable.com/"
   },
   {
    "added_at": "2026-12-19",
@@ -2865,6 +3139,183 @@
     "status": "unreachable"
    },
    "website": "https://www.alpha3d.io/"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "AlphaFold",
+    "AlphaFold 3",
+    "ألفافولد"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "medical-science"
+   ],
+   "company": "Google DeepMind",
+   "country": "GB",
+   "description": {
+    "ar": "ألفافولد سيرفر خدمة ويب تولّد تنبؤات دقيقة جدًا لبنى الجزيئات الحيوية تشمل البروتينات وDNA وRNA والمرتبطات والأيونات، وتنمذج التعديلات الكيميائية للبروتينات والأحماض النووية في منصة واحدة، مدعومة بـAlphaFold 3.",
+    "en": "AlphaFold Server is a web service that generates highly accurate biomolecular structure predictions containing proteins, DNA, RNA, ligands and ions, and models chemical modifications for proteins and nucleic acids in one platform, powered by AlphaFold 3."
+   },
+   "featured": false,
+   "id": "alphafold-server",
+   "keywords": {
+    "ar": [
+     "بنية البروتين",
+     "جزيئات حيوية",
+     "بحث علمي",
+     "AlphaFold 3"
+    ],
+    "en": [
+     "protein structure",
+     "biomolecules",
+     "research",
+     "AlphaFold 3"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=alphafoldserver.com&sz=128",
+   "name": {
+    "ar": "ألفافولد سيرفر",
+    "en": "AlphaFold Server"
+   },
+   "platforms": [
+    "web"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "unknown",
+    "note": {
+     "ar": "الصفحة لا تعرض سعرًا.",
+     "en": "The page lists no price."
+    },
+    "source": "https://alphafoldserver.com/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://alphafoldserver.com/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "research"
+   ],
+   "summary": {
+    "ar": "خدمة ويب للتنبؤ ببنى الجزيئات الحيوية مدعومة بـAlphaFold 3.",
+    "en": "Web service for biomolecular structure prediction powered by AlphaFold 3."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "التنبؤ ببنى البروتينات",
+     "نمذجة DNA وRNA والمرتبطات معًا",
+     "تسريع عمل البيولوجيا البنيوية"
+    ],
+    "en": [
+     "Predict protein structures",
+     "Model DNA, RNA and ligands together",
+     "Speed up structural biology work"
+    ]
+   },
+   "use_url": "https://alphafoldserver.com/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://alphafoldserver.com/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://alphafoldserver.com/"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "AWS Bedrock",
+    "بيدروك"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "dev-tools"
+   ],
+   "company": "Amazon Web Services",
+   "country": "US",
+   "description": {
+    "ar": "أمازون بيدروك يشغّل الاستدلال ويبني الوكلاء بمقياس واسع مع نماذج رائدة عبر نقطة واحدة، وأمان مبني في العتاد، وتحكم في التكلفة، فلا يفرض تغيّر النماذج إعادة البناء.",
+    "en": "Amazon Bedrock runs inference and builds agents at scale with leading models on one endpoint, security built into the hardware, and cost controls, so model changes do not force a rebuild."
+   },
+   "featured": false,
+   "id": "amazon-bedrock",
+   "keywords": {
+    "ar": [
+     "نماذج أساسية",
+     "واجهة برمجية",
+     "وكلاء",
+     "استدلال"
+    ],
+    "en": [
+     "foundation models",
+     "API",
+     "agents",
+     "inference"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=aws.amazon.com&sz=128",
+   "name": {
+    "ar": "أمازون بيدروك",
+    "en": "Amazon Bedrock"
+   },
+   "platforms": [
+    "api"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "paid",
+    "note": {
+     "ar": "التسعير يعتمد على نوع الوسيط والمزوّد والنموذج.",
+     "en": "Pricing depends on the modality, provider and model."
+    },
+    "source": "https://aws.amazon.com/bedrock/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://aws.amazon.com/bedrock/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "apis"
+   ],
+   "summary": {
+    "ar": "منصة AWS لتشغيل النماذج الأساسية وبناء الوكلاء بمقياس الإنتاج.",
+    "en": "AWS platform to run foundation models and build agents at production scale."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "استدعاء نماذج أساسية متعددة من نقطة واحدة",
+     "بناء وكلاء بمقياس الإنتاج",
+     "إبقاء اختيار النموذج مرنًا مع تغيّر النماذج"
+    ],
+    "en": [
+     "Call many foundation models from one endpoint",
+     "Build agents at production scale",
+     "Keep model choice flexible as models change"
+    ]
+   },
+   "use_url": "https://aws.amazon.com/bedrock/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://aws.amazon.com/bedrock/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://aws.amazon.com/bedrock/"
   },
   {
    "added_at": "2026-12-19",
@@ -3377,6 +3828,98 @@
    "website": "https://www.artisan.co/"
   },
   {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Asana AI",
+    "أسانا"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "productivity",
+    "business"
+   ],
+   "company": "Asana",
+   "country": "US",
+   "description": {
+    "ar": "أسانا برنامج إدارة مشاريع بالذكاء الاصطناعي: زملاء AI يبرزون ما يحتاج انتباهًا، ويوجهون الطلبات الواردة، ويبقون المحافظ واضحة، ويتولون العمل المتكرر بين الفرق، ويتحسنون مع الوقت.",
+    "en": "Asana is AI project management software: AI Teammates surface what needs attention, route intake, keep portfolios visible and handle repeatable work across teams, getting smarter over time."
+   },
+   "featured": false,
+   "id": "asana",
+   "keywords": {
+    "ar": [
+     "إدارة مشاريع",
+     "زملاء أذكياء",
+     "سير عمل بالوكلاء",
+     "فرق"
+    ],
+    "en": [
+     "project management",
+     "AI teammates",
+     "agentic workflows",
+     "teams"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=www.asana.com&sz=128",
+   "name": {
+    "ar": "أسانا",
+    "en": "Asana"
+   },
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "freemium",
+    "note": {
+     "ar": "خطة Personal بلا مقابل ودائمًا مجانية.",
+     "en": "Personal plan is $0, free forever."
+    },
+    "source": "https://www.asana.com/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://www.asana.com/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "tasks",
+    "analytics"
+   ],
+   "summary": {
+    "ar": "إدارة مشاريع بالذكاء الاصطناعي مع زملاء أذكياء وسير عمل بالوكلاء.",
+    "en": "AI project management with AI teammates and agentic workflows."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "توجيه الطلبات إلى المسؤول الصحيح",
+     "إبقاء المحافظ واضحة",
+     "أتمتة عمل الفريق المتكرر"
+    ],
+    "en": [
+     "Route intake to the right owner",
+     "Keep portfolios visible",
+     "Automate repeatable team work"
+    ]
+   },
+   "use_url": "https://www.asana.com/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://www.asana.com/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://www.asana.com/"
+  },
+  {
    "added_at": "2026-12-19",
    "aliases": [
     "assembly ai"
@@ -3634,6 +4177,94 @@
     "status": "needs_review"
    },
    "website": "https://azure.microsoft.com/en-us/products/ai-services/text-to-speech"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Base 44",
+    "بيس 44"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "coding"
+   ],
+   "company": "Wix",
+   "country": "IL",
+   "description": {
+    "ar": "بيس 44 يبني تطبيقات ومواقع ومنتجات ووكلاء ذكاء اصطناعي من كلماتك، مع تجهيز الحزمة كاملة مسبقًا فلا تحتاج إلى إعداد خادم أو مزوّد دفع أو قاعدة بيانات.",
+    "en": "Base44 builds apps, websites, products and AI agents from your own words, with the whole stack already in place so there is no server, payment provider or database to wire up."
+   },
+   "featured": false,
+   "id": "base44",
+   "keywords": {
+    "ar": [
+     "برمجة بالوصف",
+     "بناء تطبيقات",
+     "بدون كود",
+     "مواقع"
+    ],
+    "en": [
+     "vibe coding",
+     "app builder",
+     "no-code",
+     "websites"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=base44.com&sz=128",
+   "name": {
+    "ar": "بيس 44",
+    "en": "Base44"
+   },
+   "platforms": [
+    "web"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "freemium",
+    "note": {
+     "ar": "ابدأ مجانًا ثم ارتقِ؛ وخطة Elite بـ160 دولارًا شهريًا عند الدفع السنوي.",
+     "en": "Start free and upgrade; the Elite plan is $160 per month billed annually."
+    },
+    "source": "https://base44.com/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://base44.com/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "app-builders"
+   ],
+   "summary": {
+    "ar": "بناء تطبيقات ومواقع ووكلاء ذكاء اصطناعي بكلمات بسيطة.",
+    "en": "Build apps, websites and AI agents from plain words."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "بناء تطبيق من وصف نصي",
+     "إطلاق موقع بلا إعدادات",
+     "إنشاء وكلاء ذكاء اصطناعي داخل التطبيق"
+    ],
+    "en": [
+     "Build an app from words",
+     "Ship a website without setup",
+     "Create AI agents inside an app"
+    ]
+   },
+   "use_url": "https://base44.com/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://base44.com/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://base44.com/"
   },
   {
    "added_at": "2026-12-19",
@@ -6215,6 +6846,97 @@
    "website": "https://www.coderabbit.ai/"
   },
   {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "OpenAI Codex",
+    "Codex in ChatGPT",
+    "كوديكس"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "coding"
+   ],
+   "company": "OpenAI",
+   "country": "US",
+   "description": {
+    "ar": "كوديكس داخل ChatGPT مركز تحكم للبرمجة بالوكلاء: ينفّذ مهام هندسية من البداية للنهاية، من طلبات الدمج الروتينية إلى الميزات وإعادة الهيكلة والترحيل المعقد، ويشغّل وكلاء بالتوازي مع بيئات عمل ومساحات سحابية مدمجة. وميزة Skills تعلّمه معايير الفريق وطرق عمله.",
+    "en": "Codex in ChatGPT is a command center for agentic coding: it completes engineering tasks end to end, from routine pull requests to features, complex refactors and migrations, and runs agents in parallel with built-in worktrees and cloud environments. Skills let a team teach it its standards and workflows."
+   },
+   "featured": false,
+   "id": "codex",
+   "keywords": {
+    "ar": [
+     "وكيل برمجة",
+     "طلبات دمج",
+     "إعادة هيكلة",
+     "وكلاء متعددون"
+    ],
+    "en": [
+     "coding agent",
+     "pull requests",
+     "refactor",
+     "multi-agent"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=chatgpt.com&sz=128",
+   "name": {
+    "ar": "كوديكس",
+    "en": "Codex"
+   },
+   "platforms": [
+    "web",
+    "api",
+    "desktop"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "unknown",
+    "note": {
+     "ar": "الصفحة لا تعرض سعرًا مستقلًا؛ يُستخدم كوديكس داخل ChatGPT.",
+     "en": "The page lists no separate price; Codex is used inside ChatGPT."
+    },
+    "source": "https://chatgpt.com/codex"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://chatgpt.com/codex"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "assistants"
+   ],
+   "summary": {
+    "ar": "وكيل البرمجة من OpenAI للطرفية ومحرر الأكواد وسطح المكتب، وأصبح الآن داخل ChatGPT.",
+    "en": "OpenAI's coding agent for the terminal, IDE and desktop, now inside ChatGPT."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "بناء ميزات من البداية للنهاية",
+     "تشغيل وكلاء برمجة بالتوازي",
+     "ترحيل وإعادة هيكلة الكود"
+    ],
+    "en": [
+     "Build features end to end",
+     "Run parallel coding agents",
+     "Migrate and refactor code"
+    ]
+   },
+   "use_url": "https://chatgpt.com/codex",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://chatgpt.com/codex",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://chatgpt.com/codex"
+  },
+  {
    "added_at": "2026-12-19",
    "aliases": [
     "cohere ai"
@@ -6385,6 +7107,94 @@
     "status": "url_verified"
    },
    "website": "https://www.colossyan.com/"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Composio AI",
+    "كومبوسيو"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "dev-tools"
+   ],
+   "company": "Composio",
+   "country": null,
+   "description": {
+    "ar": "كومبوسيو يمنح ذكاءك الاصطناعي وصولًا آمنًا لأكثر من 2000 تطبيق في دقائق، مع مصادقة للوكلاء دون تدخل وكتالوج أدوات، ويعمل داخل الأداة التي تستخدمها بالفعل، سواء Claude أو ChatGPT أو Cursor.",
+    "en": "Composio gives your AI secure access to 2,000+ apps in minutes, with unattended agent authentication and a toolkit catalog, and works inside the AI you already use, whether that is Claude, ChatGPT or Cursor."
+   },
+   "featured": false,
+   "id": "composio",
+   "keywords": {
+    "ar": [
+     "استدعاء أدوات",
+     "تكاملات",
+     "مصادقة الوكلاء",
+     "MCP"
+    ],
+    "en": [
+     "tool calling",
+     "integrations",
+     "agent auth",
+     "MCP"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=composio.dev&sz=128",
+   "name": {
+    "ar": "كومبوسيو",
+    "en": "Composio"
+   },
+   "platforms": [
+    "api"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "freemium",
+    "note": {
+     "ar": "ابدأ مجانًا وارتقِ عندما يكبر الفريق.",
+     "en": "Start free and upgrade when the team grows."
+    },
+    "source": "https://composio.dev/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://composio.dev/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "apis"
+   ],
+   "summary": {
+    "ar": "منح وكلاء الذكاء الاصطناعي وصولًا آمنًا إلى آلاف التطبيقات.",
+    "en": "Give AI agents secure access to thousands of apps."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "منح الوكيل وصولًا لأكثر من 2000 تطبيق",
+     "إدارة مصادقة الوكيل دون تدخل",
+     "استخدامه داخل Claude أو ChatGPT أو Cursor"
+    ],
+    "en": [
+     "Give an agent access to 2,000+ apps",
+     "Handle agent authentication unattended",
+     "Use it inside Claude, ChatGPT or Cursor"
+    ]
+   },
+   "use_url": "https://composio.dev/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://composio.dev/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://composio.dev/"
   },
   {
    "added_at": "2026-12-19",
@@ -10148,6 +10958,96 @@
    "website": "https://www.flair.ai/"
   },
   {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "FLUX 3",
+    "Black Forest Labs",
+    "فلكس"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "image"
+   ],
+   "company": "Black Forest Labs",
+   "country": "DE",
+   "description": {
+    "ar": "Black Forest Labs مختبر ذكاء اصطناعي متقدم صاحب FLUX. وFLUX 3 نموذج متعدد الوسائط للصور والفيديو والصوت وتوقع الحركة، ويوصف ناتجه بأنه أقرب للواقع في كل الأنماط.",
+    "en": "Black Forest Labs is a frontier AI lab behind FLUX. FLUX 3 is one multimodal model for image, video, audio and action-prediction, with output described as truer to life in every kind of style."
+   },
+   "featured": false,
+   "id": "flux",
+   "keywords": {
+    "ar": [
+     "نموذج صور",
+     "متعدد الوسائط",
+     "نص إلى صورة",
+     "أوزان مفتوحة"
+    ],
+    "en": [
+     "image model",
+     "multimodal",
+     "text to image",
+     "open weights"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=bfl.ai&sz=128",
+   "name": {
+    "ar": "فلكس",
+    "en": "FLUX"
+   },
+   "platforms": [
+    "web",
+    "api"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "paid",
+    "note": {
+     "ar": "الدفع حسب الاستخدام: بلا اشتراكات أو رسوم مقاعد، وتدفع فقط مقابل ما تولّده.",
+     "en": "Pay as you go: no subscriptions or seat fees, only what you generate."
+    },
+    "source": "https://bfl.ai/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://bfl.ai/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "generation"
+   ],
+   "summary": {
+    "ar": "عائلة FLUX من Black Forest Labs لتوليد الصور والفيديو والصوت.",
+    "en": "Black Forest Labs' FLUX family of image, video and audio generation models."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "توليد صور من النص",
+     "إنشاء فيديو وصوت بنموذج واحد",
+     "أعمال صور بأنماط محكومة"
+    ],
+    "en": [
+     "Generate images from text",
+     "Create video and audio with one model",
+     "Style-controlled image work"
+    ]
+   },
+   "use_url": "https://bfl.ai/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://bfl.ai/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://bfl.ai/"
+  },
+  {
    "added_at": "2026-12-19",
    "aliases": [
     "formulabot"
@@ -10486,6 +11386,94 @@
     "status": "blocked"
    },
    "website": "https://www.freepik.com/ai"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Future House",
+    "فيوتشر هاوس"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "medical-science"
+   ],
+   "company": "FutureHouse",
+   "country": "US",
+   "description": {
+    "ar": "فيوتشر هاوس منظمة غير ربحية تبني وكلاء ذكاء اصطناعي لأتمتة البحث في الأحياء والعلوم المعقدة، وبرنامجها الرئيسي زمالة ما بعد الدكتوراه مستقلة في الذكاء الاصطناعي للعلوم تقرن باحثين في بداية مسارهم بأدوات ذكاء اصطناعي متقدمة ومشرفين أكاديميين.",
+    "en": "FutureHouse is a non-profit building AI agents to automate research in biology and other complex sciences; its flagship program is an AI-for-Science independent postdoctoral fellowship pairing early-career researchers with advanced AI tools and academic co-advisors."
+   },
+   "featured": false,
+   "id": "futurehouse",
+   "keywords": {
+    "ar": [
+     "عالم ذكاء اصطناعي",
+     "أحياء",
+     "وكلاء بحث",
+     "غير ربحي"
+    ],
+    "en": [
+     "AI scientist",
+     "biology",
+     "research agents",
+     "non-profit"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=www.futurehouse.org&sz=128",
+   "name": {
+    "ar": "فيوتشر هاوس",
+    "en": "FutureHouse"
+   },
+   "platforms": [
+    "web"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "free",
+    "note": {
+     "ar": "فيوتشر هاوس منظمة غير ربحية.",
+     "en": "FutureHouse is a non-profit."
+    },
+    "source": "https://www.futurehouse.org/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://www.futurehouse.org/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "research"
+   ],
+   "summary": {
+    "ar": "منظمة غير ربحية تبني وكلاء ذكاء اصطناعي لأتمتة الاكتشاف العلمي.",
+    "en": "Non-profit building AI agents to automate scientific discovery."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "أتمتة الاكتشاف من الأدبيات",
+     "قرن الباحثين بوكلاء ذكاء اصطناعي",
+     "إجراء بحث في الأحياء والعلوم المعقدة"
+    ],
+    "en": [
+     "Automate literature-driven discovery",
+     "Pair researchers with AI agents",
+     "Run research in biology and complex sciences"
+    ]
+   },
+   "use_url": "https://www.futurehouse.org/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://www.futurehouse.org/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://www.futurehouse.org/"
   },
   {
    "added_at": "2026-12-19",
@@ -11089,6 +12077,97 @@
    "website": "https://glass.health/"
   },
   {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Glean AI",
+    "جلين"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "research",
+    "productivity"
+   ],
+   "company": "Glean",
+   "country": "US",
+   "description": {
+    "ar": "جلين ذكاء اصطناعي للمؤسسة يفهم شركتك: سياق كامل من التطبيقات المتصلة مثل Slack وGoogle Drive وJira وConfluence وSharePoint، يشغّل البحث والمساعد والوكلاء على نطاق المؤسسة.",
+    "en": "Glean is enterprise AI that understands your company: complete context across connected apps such as Slack, Google Drive, Jira, Confluence and SharePoint, powering search, an assistant and agents at enterprise scale."
+   },
+   "featured": false,
+   "id": "glean",
+   "keywords": {
+    "ar": [
+     "بحث مؤسسي",
+     "مساعد",
+     "وكلاء",
+     "معرفة الشركة"
+    ],
+    "en": [
+     "enterprise search",
+     "assistant",
+     "agents",
+     "company knowledge"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=www.glean.com&sz=128",
+   "name": {
+    "ar": "جلين",
+    "en": "Glean"
+   },
+   "platforms": [
+    "web",
+    "slack"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "unknown",
+    "note": {
+     "ar": "الموقع لا يعرض أسعارًا علنية.",
+     "en": "The site shows no public prices."
+    },
+    "source": "https://www.glean.com/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://www.glean.com/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "answer-engine",
+    "notes"
+   ],
+   "summary": {
+    "ar": "بحث ومساعد ووكلاء ذكاء اصطناعي للمؤسسة على سياق شركتك.",
+    "en": "Enterprise AI search, assistant and agents over your company's own context."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "البحث في تطبيقات الشركة",
+     "الإجابة بسياق الشركة",
+     "تشغيل وكلاء للمؤسسة"
+    ],
+    "en": [
+     "Search across company apps",
+     "Answer questions with company context",
+     "Deploy enterprise agents"
+    ]
+   },
+   "use_url": "https://www.glean.com/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://www.glean.com/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://www.glean.com/"
+  },
+  {
    "added_at": "2026-12-19",
    "aliases": [
     "gong io"
@@ -11173,6 +12252,186 @@
     "status": "url_verified"
    },
    "website": "https://www.gong.io/"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Antigravity",
+    "أنتيجرافيتي"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "coding"
+   ],
+   "company": "Google",
+   "country": "US",
+   "description": {
+    "ar": "جوجل أنتيجرافيتي منصة تطوير تبدأ من الوكيل. وتطبيق Antigravity مركز تحكم لإدارة عدة وكلاء محليين بالتوازي وتجميع المحادثات في مشاريع، وتغطي المنصة المحرر والطرفية وأسطح العمل.",
+    "en": "Google Antigravity is an agent-first development platform. The Antigravity App is a command center for managing multiple local agents in parallel and grouping conversations into projects, with the platform covering IDE, CLI and work surfaces."
+   },
+   "featured": false,
+   "id": "google-antigravity",
+   "keywords": {
+    "ar": [
+     "بيئة تطوير بالوكلاء",
+     "وكلاء",
+     "Gemini",
+     "منصة تطوير"
+    ],
+    "en": [
+     "agentic IDE",
+     "agents",
+     "Gemini",
+     "development platform"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=antigravity.google&sz=128",
+   "name": {
+    "ar": "جوجل أنتيجرافيتي",
+    "en": "Google Antigravity"
+   },
+   "platforms": [
+    "web",
+    "desktop",
+    "cli"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "freemium",
+    "note": {
+     "ar": "خطة مجانية للبدء، وGoogle AI Pro أو Ultra للعمل اليومي بالوكلاء، وخطط أعمال على Google Cloud.",
+     "en": "Free tier to start, Google AI Pro or Ultra for daily agent work, and business plans on Google Cloud."
+    },
+    "source": "https://antigravity.google/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://antigravity.google/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "assistants"
+   ],
+   "summary": {
+    "ar": "منصة التطوير بالوكلاء من جوجل للبرمجة عبر التطبيق والمحرر والطرفية والعمل.",
+    "en": "Google's agentic development platform for coding across app, IDE, CLI and work."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "إدارة عدة وكلاء محليين في وقت واحد",
+     "العمل بأسلوب يبدأ من الوكيل",
+     "تشغيل وكلاء البرمجة من المحرر أو الطرفية"
+    ],
+    "en": [
+     "Manage several local agents at once",
+     "Build in an agent-first workflow",
+     "Run coding agents from IDE or CLI"
+    ]
+   },
+   "use_url": "https://antigravity.google/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://antigravity.google/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://antigravity.google/"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Genie 4",
+    "جيني من جوجل"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "games",
+    "3d"
+   ],
+   "company": "Google DeepMind",
+   "country": "US",
+   "description": {
+    "ar": "جيني 4 أحدث نماذج العوالم من جوجل ديب مايند وأكثرها واقعية وتفاعلًا: جيل جديد من محاكاة العوالم يبني على قدرات عائلة Gemini، ويولّد عوالم ثلاثية الأبعاد قابلة للعب من وصف نصي.",
+    "en": "Genie 4 is Google DeepMind's most realistic and interactive world model yet: a new generation of world simulation that builds on capabilities from the Gemini family, generating playable 3D worlds from prompts."
+   },
+   "featured": false,
+   "id": "google-genie",
+   "keywords": {
+    "ar": [
+     "نموذج عالم",
+     "عوالم قابلة للعب",
+     "محاكاة",
+     "ثلاثي الأبعاد"
+    ],
+    "en": [
+     "world model",
+     "playable worlds",
+     "simulation",
+     "3D"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=deepmind.google&sz=128",
+   "name": {
+    "ar": "جوجل جيني",
+    "en": "Google Genie"
+   },
+   "platforms": [
+    "web"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "unknown",
+    "note": {
+     "ar": "الصفحة لا تعرض سعرًا.",
+     "en": "The page lists no price."
+    },
+    "source": "https://deepmind.google/models/genie/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://deepmind.google/models/genie/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "assets",
+    "generation"
+   ],
+   "summary": {
+    "ar": "نموذج العوالم من جوجل ديب مايند الذي يولّد عوالم تفاعلية قابلة للعب.",
+    "en": "Google DeepMind's world model that generates interactive, playable worlds."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "توليد عوالم ثلاثية الأبعاد قابلة للعب من وصف",
+     "نمذجة بيئات ألعاب أولية",
+     "محاكاة مشاهد تفاعلية"
+    ],
+    "en": [
+     "Generate playable 3D worlds from a prompt",
+     "Prototype game environments",
+     "Simulate interactive scenes"
+    ]
+   },
+   "use_url": "https://deepmind.google/models/genie/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://deepmind.google/models/genie/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://deepmind.google/models/genie/"
   },
   {
    "added_at": "2026-12-19",
@@ -12709,6 +13968,95 @@
    "website": "https://higgsfield.ai/"
   },
   {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Hippocratic",
+    "هيبوكراتيك"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "medical-science"
+   ],
+   "company": "Hippocratic AI",
+   "country": "US",
+   "description": {
+    "ar": "هيبوكراتيك AI تبني ما تصفه بأنه الذكاء الصوتي السريري الأكثر أمانًا في الرعاية الصحية، بوكلاء مصممين لمحادثات المرضى وجيل جديد من المنسّقين يستهدف النتائج بدل المهام.",
+    "en": "Hippocratic AI builds what it describes as the safest clinical voice AI for healthcare, with agents designed for patient conversations and a next generation of orchestrators for outcomes rather than tasks."
+   },
+   "featured": false,
+   "id": "hippocratic-ai",
+   "keywords": {
+    "ar": [
+     "وكلاء صحيون",
+     "ذكاء صوتي",
+     "مكالمات المرضى",
+     "سريري"
+    ],
+    "en": [
+     "healthcare agents",
+     "voice AI",
+     "patient calls",
+     "clinical"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=www.hippocraticai.com&sz=128",
+   "name": {
+    "ar": "هيبوكراتيك AI",
+    "en": "Hippocratic AI"
+   },
+   "platforms": [
+    "web",
+    "api"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "unknown",
+    "note": {
+     "ar": "الصفحة لا تعرض سعرًا.",
+     "en": "The page lists no price."
+    },
+    "source": "https://www.hippocraticai.com/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://www.hippocraticai.com/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "clinical"
+   ],
+   "summary": {
+    "ar": "وكلاء صوتيون سريريون يركزون على السلامة في الرعاية الصحية.",
+    "en": "Safety-focused clinical voice AI agents for healthcare."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "إجراء مكالمات متابعة للمرضى",
+     "التعامل مع المتابعات السريرية الروتينية",
+     "دعم برامج علوم الحياة"
+    ],
+    "en": [
+     "Run patient outreach calls",
+     "Handle routine clinical follow-ups",
+     "Support life-sciences programs"
+    ]
+   },
+   "use_url": "https://www.hippocraticai.com/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://www.hippocraticai.com/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://www.hippocraticai.com/"
+  },
+  {
    "added_at": "2026-12-19",
    "aliases": [
     "hubspot breeze"
@@ -14075,6 +15423,94 @@
    "website": "https://www.jina.ai/"
   },
   {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Google Jules",
+    "جولز"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "coding"
+   ],
+   "company": "Google",
+   "country": "US",
+   "description": {
+    "ar": "جولز يتولى مهام البرمجة التي لا تريد فعلها، مثل إصلاح الأخطاء ورفع الإصدارات وإصلاح الاختبارات وبناء الميزات: تختار مستودعًا وفرعًا في GitHub وتكتب وصفًا مفصلًا وهو ينفّذ.",
+    "en": "Jules takes coding tasks you don't want to do, such as bug fixing, version bumps, test fixes and feature building: you select a GitHub repository and branch, write a detailed prompt, and it works."
+   },
+   "featured": false,
+   "id": "jules",
+   "keywords": {
+    "ar": [
+     "وكيل مستقل",
+     "GitHub",
+     "إصلاح أخطاء",
+     "اختبارات"
+    ],
+    "en": [
+     "autonomous agent",
+     "GitHub",
+     "bug fixing",
+     "tests"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=jules.google&sz=128",
+   "name": {
+    "ar": "جولز",
+    "en": "Jules"
+   },
+   "platforms": [
+    "web"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "unknown",
+    "note": {
+     "ar": "الصفحة لا تذكر سعرًا.",
+     "en": "The page does not state a price."
+    },
+    "source": "https://jules.google/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://jules.google/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "assistants"
+   ],
+   "summary": {
+    "ar": "وكيل برمجة مستقل من جوجل يعمل على مستودعاتك في GitHub.",
+    "en": "Google's autonomous coding agent that works on your GitHub repositories."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "إصلاح الأخطاء بشكل غير متزامن",
+     "تحديث الإصدارات وإصلاح الاختبارات",
+     "بناء ميزات صغيرة من وصف نصي"
+    ],
+    "en": [
+     "Fix bugs asynchronously",
+     "Bump versions and fix tests",
+     "Build small features from a prompt"
+    ]
+   },
+   "use_url": "https://jules.google/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://jules.google/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://jules.google/"
+  },
+  {
    "added_at": "2026-12-19",
    "aliases": [
     "julius ai"
@@ -14667,6 +16103,96 @@
     "status": "url_verified"
    },
    "website": "https://www.kimi.com/"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "AWS Kiro",
+    "كيرو"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "coding"
+   ],
+   "company": "Amazon Web Services",
+   "country": "US",
+   "description": {
+    "ar": "وكلاء كيرو يخططون ويبنون ويراجعون ويتحققون من عمل هندسي حقيقي على جهازك أو في السحابة. وميزة Crew تمنح الفرق مساحة عمل مشتركة للوكلاء، مع مزامنة الذاكرة بين التطبيقات والأجهزة، وسياسات ككود، وقياسات شبه لحظية.",
+    "en": "Kiro agents plan, build, review and verify real engineering work on your local machine or in the cloud. Crew gives teams one shared agent workspace, with memory sync across apps and devices, policy as code and near real-time telemetry."
+   },
+   "featured": false,
+   "id": "kiro",
+   "keywords": {
+    "ar": [
+     "مواصفات أولا",
+     "بيئة تطوير بالوكلاء",
+     "AWS",
+     "مراجعة كود"
+    ],
+    "en": [
+     "spec-driven",
+     "agentic IDE",
+     "AWS",
+     "code review"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=kiro.dev&sz=128",
+   "name": {
+    "ar": "كيرو",
+    "en": "Kiro"
+   },
+   "platforms": [
+    "desktop",
+    "cli",
+    "web"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "freemium",
+    "note": {
+     "ar": "خطة Kiro Free بلا مقابل مع 50 رصيدًا، والترقية إلى Pro تمنح بقية الشهر مجانًا مع 500 رصيد تجريبي.",
+     "en": "Kiro Free costs $0 with 50 credits; upgrading to Pro gives the rest of the month free plus 500 trial credits."
+    },
+    "source": "https://kiro.dev/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://kiro.dev/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "assistants"
+   ],
+   "summary": {
+    "ar": "بيئة تطوير بالوكلاء تعتمد المواصفات من AWS.",
+    "en": "AWS's spec-driven agentic IDE."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "تحويل النية إلى مواصفات وكود",
+     "مراجعة العمل الهندسي والتحقق منه",
+     "تشغيل الوكلاء محليًا أو سحابيًا"
+    ],
+    "en": [
+     "Turn intent into specs and code",
+     "Review and verify engineering work",
+     "Run agents locally or in the cloud"
+    ]
+   },
+   "use_url": "https://kiro.dev/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://kiro.dev/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://kiro.dev/"
   },
   {
    "added_at": "2026-12-19",
@@ -15603,6 +17129,94 @@
    "website": "https://www.layer.ai/"
   },
   {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Google Learn About",
+    "ليرن أباوت"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "education"
+   ],
+   "company": "Google",
+   "country": "US",
+   "description": {
+    "ar": "ليرن أباوت رفيق تعلم حواري من جوجل يساعدك على استيعاب موضوعات جديدة وتعميق فهمك، ويتكيف مع فضولك وأهدافك في التعلم.",
+    "en": "Learn About is a conversational learning companion from Google that helps you grasp new topics and deepen your understanding, adapting to your curiosity and learning goals."
+   },
+   "featured": false,
+   "id": "learn-about",
+   "keywords": {
+    "ar": [
+     "رفيق تعلم",
+     "دراسة",
+     "شرح",
+     "جوجل"
+    ],
+    "en": [
+     "learning companion",
+     "study",
+     "explanations",
+     "Google"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=learning.google.com&sz=128",
+   "name": {
+    "ar": "ليرن أباوت",
+    "en": "Learn About"
+   },
+   "platforms": [
+    "web"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "unknown",
+    "note": {
+     "ar": "الصفحة لا تعرض سعرًا.",
+     "en": "The page lists no price."
+    },
+    "source": "https://learning.google.com/experiments/learn-about"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://learning.google.com/experiments/learn-about"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "study"
+   ],
+   "summary": {
+    "ar": "رفيق التعلم الحواري من جوجل.",
+    "en": "Google's conversational learning companion."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "تعلم موضوعًا جديدًا بالمحادثة",
+     "الحصول على شرح يتكيف مع هدفك",
+     "الدراسة بالوتيرة التي تناسبك"
+    ],
+    "en": [
+     "Learn a new topic conversationally",
+     "Get explanations adapted to your goal",
+     "Study at your own pace"
+    ]
+   },
+   "use_url": "https://learning.google.com/experiments/learn-about",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://learning.google.com/experiments/learn-about",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://learning.google.com/experiments/learn-about"
+  },
+  {
    "added_at": "2026-12-19",
    "aliases": [
     "mistral chat"
@@ -15943,6 +17557,280 @@
     "status": "blocked"
    },
    "website": "https://leonardo.ai/"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Letta AI",
+    "MemGPT",
+    "ليتا"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "dev-tools"
+   ],
+   "company": "Letta",
+   "country": "US",
+   "description": {
+    "ar": "ليتا مختبر بحث في سان فرانسيسكو يبني آلات تتعلم: وكلاء تجريبيون يتذكرون كل شيء ويتعلمون باستمرار ويحسّنون أنفسهم مع الوقت، ويُقدَّم كمنصة بخطط مجانية ومدفوعة.",
+    "en": "Letta is an AI research lab in San Francisco building machines that learn: experiential agents that remember everything, learn continuously and improve themselves over time, offered as a platform with free and Pro plans."
+   },
+   "featured": false,
+   "id": "letta",
+   "keywords": {
+    "ar": [
+     "وكلاء بحالة",
+     "ذاكرة",
+     "إطار وكلاء",
+     "تعلّم"
+    ],
+    "en": [
+     "stateful agents",
+     "memory",
+     "agent framework",
+     "learning"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=www.letta.com&sz=128",
+   "name": {
+    "ar": "ليتا",
+    "en": "Letta"
+   },
+   "platforms": [
+    "api",
+    "web",
+    "cli"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "freemium",
+    "note": {
+     "ar": "الخطط المجانية تستخدم مفاتيحك وتقتصر على 3 وكلاء بحالة، وPro بـ20 دولارًا شهريًا مع رصيد 20 دولارًا.",
+     "en": "Free plans bring your own API keys and are limited to 3 stateful agents; Pro is $20 per month with $20 in credits."
+    },
+    "source": "https://www.letta.com/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://www.letta.com/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "frameworks"
+   ],
+   "summary": {
+    "ar": "منصة لوكلاء بحالة يتذكرون ويتحسنون مع الوقت.",
+    "en": "Platform for stateful agents that remember and improve over time."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "بناء وكلاء يتذكرون كل شيء",
+     "تشغيل وكلاء بحالة في السحابة",
+     "تحسين الوكلاء مع الوقت"
+    ],
+    "en": [
+     "Build agents that remember everything",
+     "Run stateful agents in the cloud",
+     "Improve agents over time"
+    ]
+   },
+   "use_url": "https://www.letta.com/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://www.letta.com/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://www.letta.com/"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Lindy AI",
+    "ليندي"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "productivity",
+    "business"
+   ],
+   "company": "Lindy",
+   "country": "US",
+   "description": {
+    "ar": "ليندي موظف ذكاء اصطناعي يتصل بأدواتك ويتعلم طريقة عملك وينجز عملًا حقيقيًا عنك، من متابعة الفواتير المتأخرة إلى مهام الفريق المتكررة، ويوصف إعداده بأنه يستغرق دقيقتين.",
+    "en": "Lindy is an AI employee that plugs into your tools, learns how you work and takes real work off your plate, from chasing late invoices to repeatable team tasks; setup is described as two minutes."
+   },
+   "featured": false,
+   "id": "lindy",
+   "keywords": {
+    "ar": [
+     "موظف ذكي",
+     "وكلاء",
+     "أتمتة",
+     "سير عمل"
+    ],
+    "en": [
+     "AI employee",
+     "agents",
+     "automation",
+     "workflows"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=www.lindy.ai&sz=128",
+   "name": {
+    "ar": "ليندي",
+    "en": "Lindy"
+   },
+   "platforms": [
+    "web"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "freemium",
+    "note": {
+     "ar": "خطة مجانية برصيد 50 دولارًا لمدة 7 أيام، ثم خطط مدفوعة بالرصيد.",
+     "en": "Free plan with $50 in credits that last 7 days, then paid credit plans."
+    },
+    "source": "https://www.lindy.ai/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://www.lindy.ai/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "tasks",
+    "sales"
+   ],
+   "summary": {
+    "ar": "موظف ذكاء اصطناعي يتصل بأدواتك ويأخذ العمل عنك.",
+    "en": "An AI employee that plugs into your tools and takes work off your plate."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "متابعة الفواتير المتأخرة تلقائيًا",
+     "إنجاز الأعمال المتكررة للفريق",
+     "ربط الوكيل بأدواتك"
+    ],
+    "en": [
+     "Chase late invoices automatically",
+     "Handle repeatable team work",
+     "Connect an agent to your tools"
+    ]
+   },
+   "use_url": "https://www.lindy.ai/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://www.lindy.ai/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://www.lindy.ai/"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Linear App",
+    "لينير"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "productivity"
+   ],
+   "company": "Linear",
+   "country": "US",
+   "description": {
+    "ar": "لينير نظام تطوير المنتجات: مهام ومشاريع وخرائط طريق للفرق، مع منصة وكلاء ووكيل Linear يعمل على مهامك، وأتمتة مدمجة.",
+    "en": "Linear is the system for product development: issues, projects and roadmaps for teams, plus an agent platform and a Linear Agent that work on your issues, with automations built in."
+   },
+   "featured": false,
+   "id": "linear",
+   "keywords": {
+    "ar": [
+     "تتبع المهام",
+     "تطوير المنتج",
+     "منصة وكلاء",
+     "إدارة مشاريع"
+    ],
+    "en": [
+     "issue tracking",
+     "product development",
+     "agent platform",
+     "project management"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=linear.app&sz=128",
+   "name": {
+    "ar": "لينير",
+    "en": "Linear"
+   },
+   "platforms": [
+    "web",
+    "macos",
+    "windows",
+    "ios",
+    "android",
+    "api"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "freemium",
+    "note": {
+     "ar": "خطة مجانية بلا مقابل، وBasic بـ10 دولارات للمستخدم شهريًا عند الدفع السنوي.",
+     "en": "Free plan at $0; Basic is $10 per user per month billed yearly."
+    },
+    "source": "https://linear.app/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://linear.app/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "tasks"
+   ],
+   "summary": {
+    "ar": "نظام تطوير المنتجات للفرق والوكلاء.",
+    "en": "Product development system for teams and agents."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "تتبع مهام المنتج ومشاريعه",
+     "تشغيل وكيل Linear على مهامك",
+     "أتمتة سير التطوير"
+    ],
+    "en": [
+     "Track product issues and projects",
+     "Run a Linear Agent on your issues",
+     "Automate development workflows"
+    ]
+   },
+   "use_url": "https://linear.app/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://linear.app/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://linear.app/"
   },
   {
    "added_at": "2026-12-19",
@@ -17648,6 +19536,96 @@
    "website": "https://www.meta.ai/"
   },
   {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Azure AI Foundry",
+    "Azure OpenAI Service",
+    "فاوندري"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "dev-tools"
+   ],
+   "company": "Microsoft",
+   "country": "US",
+   "description": {
+    "ar": "مايكروسوفت فاوندري منصة موحدة لبناء تطبيقات ووكلاء ذكاء اصطناعي تفهم سياق عملك، وتثبيتها في بياناتك وحوكمتها، وتجمع دورة حياة الوكيل كاملة على Azure.",
+    "en": "Microsoft Foundry is a unified platform to build, ground and govern AI apps and agents that understand your business context, bringing together the full agent lifecycle on Azure."
+   },
+   "featured": false,
+   "id": "microsoft-foundry",
+   "keywords": {
+    "ar": [
+     "Azure",
+     "وكلاء",
+     "تطبيقات ذكية",
+     "حوكمة"
+    ],
+    "en": [
+     "Azure",
+     "agents",
+     "AI apps",
+     "governance"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=azure.microsoft.com&sz=128",
+   "name": {
+    "ar": "مايكروسوفت فاوندري",
+    "en": "Microsoft Foundry"
+   },
+   "platforms": [
+    "api",
+    "web"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "paid",
+    "note": {
+     "ar": "تُحسب التكلفة حسب الاستخدام على Azure.",
+     "en": "Priced per use on Azure."
+    },
+    "source": "https://azure.microsoft.com/en-us/products/ai-foundry"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://azure.microsoft.com/en-us/products/ai-foundry"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "apis"
+   ],
+   "summary": {
+    "ar": "منصة Azure الموحدة لبناء تطبيقات ووكلاء الذكاء الاصطناعي وتثبيتها وحوكمتها.",
+    "en": "Azure's unified platform to build, ground and govern AI apps and agents."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "بناء تطبيقات ووكلاء ذكاء اصطناعي",
+     "تثبيت النماذج في سياق العمل",
+     "حوكمة استخدام الذكاء الاصطناعي في المؤسسة"
+    ],
+    "en": [
+     "Build AI apps and agents",
+     "Ground models in business context",
+     "Govern AI use across an organization"
+    ]
+   },
+   "use_url": "https://azure.microsoft.com/en-us/products/ai-foundry",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://azure.microsoft.com/en-us/products/ai-foundry",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://azure.microsoft.com/en-us/products/ai-foundry"
+  },
+  {
    "added_at": "2026-12-19",
    "aliases": [
     "midjourney ai"
@@ -18679,6 +20657,97 @@
    "website": "https://www.nabla.com/"
   },
   {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Nano Banana Pro",
+    "Gemini Image",
+    "نانو بنانا"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "image"
+   ],
+   "company": "Google",
+   "country": "US",
+   "description": {
+    "ar": "نانو بنانا عائلة نماذج جوجل ديب مايند لتوليد الصور وتعديلها بدقة وذكاء، مبنية على Gemini.",
+    "en": "Nano Banana is Google DeepMind's family of precise and intelligent image generation and editing models, built on Gemini."
+   },
+   "featured": false,
+   "id": "nano-banana",
+   "keywords": {
+    "ar": [
+     "توليد صور",
+     "تعديل صور",
+     "Gemini",
+     "واقعية"
+    ],
+    "en": [
+     "image generation",
+     "image editing",
+     "Gemini",
+     "photorealism"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=deepmind.google&sz=128",
+   "name": {
+    "ar": "نانو بنانا",
+    "en": "Nano Banana"
+   },
+   "platforms": [
+    "web",
+    "api"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "unknown",
+    "note": {
+     "ar": "الصفحة لا تعرض سعرًا؛ الوصول عبر Gemini وواجهات جوجل.",
+     "en": "The page lists no price; access is through Gemini and Google's APIs."
+    },
+    "source": "https://deepmind.google/models/gemini-image/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://deepmind.google/models/gemini-image/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "generation",
+    "editing"
+   ],
+   "summary": {
+    "ar": "نماذج جوجل ديب مايند لتوليد الصور وتعديلها بدقة، مبنية على Gemini.",
+    "en": "Google DeepMind's precise image generation and editing models, built on Gemini."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "توليد صور واقعية",
+     "تعديل الصور بتعليمات دقيقة",
+     "إنشاء نصوص وإنفوجرافيك داخل الصورة"
+    ],
+    "en": [
+     "Generate photorealistic images",
+     "Edit images with precise instructions",
+     "Create text and infographics inside images"
+    ]
+   },
+   "use_url": "https://deepmind.google/models/gemini-image/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://deepmind.google/models/gemini-image/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://deepmind.google/models/gemini-image/"
+  },
+  {
    "added_at": "2026-12-19",
    "aliases": [
     "nanonets"
@@ -19539,6 +21608,191 @@
    "website": "https://ollama.com/"
   },
   {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Open Claw",
+    "أوبن كلاو"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "chat-assistants",
+    "productivity"
+   ],
+   "company": "OpenClaw",
+   "country": null,
+   "description": {
+    "ar": "أوبن كلاو مساعد ذكاء اصطناعي مفتوح المصدر يعمل على جهازك: تطبيق سطح مكتب مجاني لويندوز وماك ولينكس، مع تطبيق هاتف يتصل ببوابة OpenClaw الخاصة بك، لمهام مثل مقارنة مواعيد التقويم وصياغة ردود لمراجعتها.",
+    "en": "OpenClaw is an open-source AI assistant that runs on your computer: a free desktop app for Windows, macOS and Linux, with a mobile app connected to your own OpenClaw Gateway, for tasks such as comparing calendar openings and drafting replies for approval."
+   },
+   "featured": false,
+   "id": "openclaw",
+   "keywords": {
+    "ar": [
+     "مساعد شخصي",
+     "مفتوح المصدر",
+     "تطبيق سطح مكتب",
+     "أتمتة"
+    ],
+    "en": [
+     "personal assistant",
+     "open source",
+     "desktop app",
+     "automation"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=openclaw.ai&sz=128",
+   "name": {
+    "ar": "أوبن كلاو",
+    "en": "OpenClaw"
+   },
+   "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "ios",
+    "android"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "free",
+    "note": {
+     "ar": "يعرض الموقع تطبيق سطح مكتب مجانيًا لويندوز وماك ولينكس.",
+     "en": "The site offers a free desktop app for Windows, macOS and Linux."
+    },
+    "source": "https://openclaw.ai/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://openclaw.ai/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "general-assistant",
+    "tasks"
+   ],
+   "summary": {
+    "ar": "مساعد شخصي مفتوح المصدر يعمل على جهازك.",
+    "en": "Open-source personal assistant that runs on your own computer."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "تشغيل مساعد على جهازك",
+     "أتمتة المهام اليومية",
+     "التحكم فيه من الهاتف"
+    ],
+    "en": [
+     "Run an assistant on your own computer",
+     "Automate everyday tasks",
+     "Control it from your phone"
+    ]
+   },
+   "use_url": "https://openclaw.ai/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://openclaw.ai/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://openclaw.ai/"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Open Code",
+    "أوبن كود"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "coding"
+   ],
+   "company": "OpenCode",
+   "country": null,
+   "description": {
+    "ar": "أوبن كود وكيل برمجة مفتوح المصدر: ابدأ بنماذج مجانية أو استخدم أي مزوّد من أكثر من 200، واستعمله من تطبيق سطح المكتب أو الطرفية أو هاتفك أو داخل كودك.",
+    "en": "OpenCode is an open-source coding agent: start with free models or bring any of 200+ providers, and use it from the desktop app, the terminal, your phone or your own code."
+   },
+   "featured": false,
+   "id": "opencode",
+   "keywords": {
+    "ar": [
+     "مفتوح المصدر",
+     "وكيل برمجة",
+     "أي نموذج",
+     "طرفية"
+    ],
+    "en": [
+     "open source",
+     "coding agent",
+     "any model",
+     "terminal"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=opencode.ai&sz=128",
+   "name": {
+    "ar": "أوبن كود",
+    "en": "OpenCode"
+   },
+   "platforms": [
+    "desktop",
+    "cli",
+    "web",
+    "api"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "open_source",
+    "note": {
+     "ar": "يصفه الموقع بأنه وكيل البرمجة مفتوح المصدر، مع نماذج مجانية للبدء أو أكثر من 200 مزوّد.",
+     "en": "The site describes it as the open source coding agent, with free models to start or 200+ providers."
+    },
+    "source": "https://opencode.ai/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://opencode.ai/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "assistants"
+   ],
+   "summary": {
+    "ar": "وكيل برمجة مفتوح المصدر يعمل مع أي نموذج.",
+    "en": "Open-source coding agent that works with any model."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "البرمجة بنماذج مجانية أو مزوّدك الخاص",
+     "استخدامه على سطح المكتب أو الطرفية أو الهاتف",
+     "إبقاء الوكيل على جهازك"
+    ],
+    "en": [
+     "Code with free models or your own provider",
+     "Use it on desktop, terminal or phone",
+     "Keep the agent local to your machine"
+    ]
+   },
+   "use_url": "https://opencode.ai/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://opencode.ai/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://opencode.ai/"
+  },
+  {
    "added_at": "2026-12-19",
    "aliases": [
     "open evidence",
@@ -20218,6 +22472,101 @@
     "status": "blocked"
    },
    "website": "https://www.perplexity.ai/"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Comet Browser",
+    "Perplexity Comet",
+    "كوميت"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "chat-assistants",
+    "research"
+   ],
+   "company": "Perplexity",
+   "country": "US",
+   "description": {
+    "ar": "كوميت متصفح ذكاء اصطناعي من Perplexity، متاح لماك وويندوز وiOS وأندرويد، مع مساعد يعمل بجانب تبويباتك ومستنداتك وبريدك.",
+    "en": "Comet is an AI browser from Perplexity, available for Mac, Windows, iOS and Android, with an assistant that works alongside your tabs, documents and inbox."
+   },
+   "featured": false,
+   "id": "perplexity-comet",
+   "keywords": {
+    "ar": [
+     "متصفح ذكي",
+     "مساعد",
+     "تبويبات",
+     "بحث"
+    ],
+    "en": [
+     "AI browser",
+     "assistant",
+     "tabs",
+     "research"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=www.perplexity.ai&sz=128",
+   "name": {
+    "ar": "كوميت",
+    "en": "Comet"
+   },
+   "platforms": [
+    "macos",
+    "windows",
+    "ios",
+    "android",
+    "browser"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "unknown",
+    "note": {
+     "ar": "الصفحة لا تذكر سعرًا.",
+     "en": "The page does not state a price."
+    },
+    "source": "https://www.perplexity.ai/comet"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://www.perplexity.ai/comet"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "general-assistant",
+    "answer-engine"
+   ],
+   "summary": {
+    "ar": "متصفح ذكاء اصطناعي من Perplexity بمساعد داخل جلسة التصفح.",
+    "en": "Perplexity's AI browser with an assistant inside the browsing session."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "التصفح مع مساعد داخل التبويب",
+     "السؤال عن الصفحة المفتوحة",
+     "جمع البحث والبريد في مكان واحد"
+    ],
+    "en": [
+     "Browse with an assistant in the tab",
+     "Ask about the page you are on",
+     "Keep research and inbox work together"
+    ]
+   },
+   "use_url": "https://www.perplexity.ai/comet",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://www.perplexity.ai/comet",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://www.perplexity.ai/comet"
   },
   {
    "added_at": "2026-12-19",
@@ -22259,6 +24608,96 @@
    "website": "https://puzzle.io/"
   },
   {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Qdrant Cloud",
+    "كدرانت"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "dev-tools"
+   ],
+   "company": "Qdrant",
+   "country": "DE",
+   "description": {
+    "ar": "كدرانت يساعدك على بناء الاسترجاع الذي تريده لتطبيقات الذكاء الاصطناعي: بحث متجهي عالي الأداء بكامل مزاياه وبأي حجم، وبأي نموذج نشر، مُدار أو على خادمك.",
+    "en": "Qdrant helps you build the AI retrieval you want: high-performance, full-feature vector search at any scale, with any deployment model, managed or self-hosted."
+   },
+   "featured": false,
+   "id": "qdrant",
+   "keywords": {
+    "ar": [
+     "بحث متجهي",
+     "استرجاع",
+     "RAG",
+     "قاعدة بيانات"
+    ],
+    "en": [
+     "vector search",
+     "retrieval",
+     "RAG",
+     "database"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=qdrant.tech&sz=128",
+   "name": {
+    "ar": "كدرانت",
+    "en": "Qdrant"
+   },
+   "platforms": [
+    "api",
+    "self_hosted",
+    "cloud"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "freemium",
+    "note": {
+     "ar": "خطة مجانية دائمًا للاختبار، وخطة Standard المدفوعة حسب الاستخدام.",
+     "en": "Free tier free forever for testing; paid Standard tier is usage-based."
+    },
+    "source": "https://qdrant.tech/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://qdrant.tech/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "vector-db"
+   ],
+   "summary": {
+    "ar": "محرك بحث متجهي عالي الأداء لاسترجاع معلومات الذكاء الاصطناعي.",
+    "en": "High-performance vector search engine for AI retrieval."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "بناء استرجاع لتطبيقات الذكاء الاصطناعي",
+     "تشغيل بحث متجهي بأي حجم",
+     "النشر المُدار أو على خادمك"
+    ],
+    "en": [
+     "Build retrieval for AI apps",
+     "Run vector search at any scale",
+     "Deploy managed or self-hosted"
+    ]
+   },
+   "use_url": "https://qdrant.tech/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://qdrant.tech/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://qdrant.tech/"
+  },
+  {
    "added_at": "2026-12-19",
    "aliases": [
     "codiumai"
@@ -23023,6 +25462,97 @@
     "status": "url_verified"
    },
    "website": "https://www.recraft.ai/"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Relevance",
+    "ريليفانس"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "business",
+    "marketing"
+   ],
+   "company": "Relevance AI",
+   "country": null,
+   "description": {
+    "ar": "ريليفانس AI تبني قوى عمل ذكية لفرق التسويق والمبيعات والإيرادات، بهدف تحويل سلسلة الإيرادات إلى عملية صناعية: وكلاء يدفعون الوعي والعملاء المحتملين ومؤشرات الإيراد، مع أكثر من 2000 تكامل ووكلاء اتصال واجتماعات وتقييمات وتحليلات.",
+    "en": "Relevance AI builds AI workforces for GTM and revenue teams, aiming to industrialize the revenue supply chain: agents that drive awareness, leads and revenue KPIs, with 2,000+ integrations, calling and meeting agents, evaluations and analytics."
+   },
+   "featured": false,
+   "id": "relevance-ai",
+   "keywords": {
+    "ar": [
+     "قوة عمل ذكية",
+     "فرق الإيرادات",
+     "وكلاء",
+     "مبيعات"
+    ],
+    "en": [
+     "AI workforce",
+     "GTM",
+     "agents",
+     "revenue"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=relevanceai.com&sz=128",
+   "name": {
+    "ar": "ريليفانس AI",
+    "en": "Relevance AI"
+   },
+   "platforms": [
+    "web",
+    "api"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "paid",
+    "note": {
+     "ar": "خطة Enterprise بتسعير مخصص.",
+     "en": "Enterprise plan with custom pricing."
+    },
+    "source": "https://relevanceai.com/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://relevanceai.com/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "sales",
+    "ads"
+   ],
+   "summary": {
+    "ar": "عمال ذكاء اصطناعي لفرق التسويق والمبيعات والإيرادات.",
+    "en": "AI workers for go-to-market and revenue teams."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "تشغيل عمال ذكاء اصطناعي للمبيعات والتسويق",
+     "أتمتة عمل فرق الإيرادات",
+     "ربط أكثر من 2000 تكامل"
+    ],
+    "en": [
+     "Run AI workers for sales and marketing",
+     "Automate GTM work",
+     "Connect 2,000+ integrations"
+    ]
+   },
+   "use_url": "https://relevanceai.com/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://relevanceai.com/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://relevanceai.com/"
   },
   {
    "added_at": "2026-12-19",
@@ -28542,6 +31072,95 @@
    "website": "https://www.tortus.ai/"
   },
   {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Trae AI",
+    "تراي"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "coding"
+   ],
+   "company": "ByteDance",
+   "country": "CN",
+   "description": {
+    "ar": "تراي يجمع TraeCode، مهندس برمجة ذكي، مع TraeWork، مساعد عمل ذكي، ويستخدم وكلاء متعددين عبر دورة التطوير كاملة.",
+    "en": "TRAE pairs TraeCode, an AI coding engineer, with TraeWork, an AI work assistant, and uses multiple agents across the whole development lifecycle."
+   },
+   "featured": false,
+   "id": "trae",
+   "keywords": {
+    "ar": [
+     "بيئة تطوير ذكية",
+     "وكلاء متعددون",
+     "مهندس برمجة",
+     "مساعد عمل"
+    ],
+    "en": [
+     "AI IDE",
+     "multi-agent",
+     "coding engineer",
+     "work assistant"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=www.trae.ai&sz=128",
+   "name": {
+    "ar": "تراي",
+    "en": "TRAE"
+   },
+   "platforms": [
+    "desktop",
+    "web"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "freemium",
+    "note": {
+     "ar": "خطة مجانية بلا مقابل، وPro بـ20 دولارًا شهريًا وPro+ بـ60 دولارًا شهريًا.",
+     "en": "Free plan at $0; Pro is $20 per month and Pro+ $60 per month."
+    },
+    "source": "https://www.trae.ai/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://www.trae.ai/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "assistants"
+   ],
+   "summary": {
+    "ar": "بيئة برمجة ذكية بوكلاء متعددين ومساعد عمل.",
+    "en": "AI coding environment with multi-agent work and a work assistant."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "تشغيل عدة وكلاء على مشكلة واحدة",
+     "أتمتة دورة التطوير",
+     "الاستعانة بمساعد عمل ذكي بجانب البرمجة"
+    ],
+    "en": [
+     "Run multiple agents on one problem",
+     "Automate the development lifecycle",
+     "Get an AI work assistant alongside coding"
+    ]
+   },
+   "use_url": "https://www.trae.ai/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://www.trae.ai/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://www.trae.ai/"
+  },
+  {
    "added_at": "2026-12-19",
    "aliases": [
     "tripo3d"
@@ -29644,6 +32263,96 @@
    "website": "https://www.veed.io/"
   },
   {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Veo 3",
+    "Veo 3.1",
+    "فيو"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "video"
+   ],
+   "company": "Google DeepMind",
+   "country": "US",
+   "description": {
+    "ar": "فيو نموذج توليد الفيديو الرائد من جوجل ديب مايند، مصمم لتمكين صناع الأفلام والقصص؛ ويوصف Veo 3.1 بأنه فيديو يلتقي بالصوت.",
+    "en": "Veo is Google DeepMind's leading video generation model, designed to empower filmmakers and storytellers; Veo 3.1 is described as video that meets audio."
+   },
+   "featured": false,
+   "id": "veo",
+   "keywords": {
+    "ar": [
+     "توليد فيديو",
+     "صوت أصلي",
+     "صناعة أفلام",
+     "نص إلى فيديو"
+    ],
+    "en": [
+     "video generation",
+     "native audio",
+     "filmmaking",
+     "text to video"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=deepmind.google&sz=128",
+   "name": {
+    "ar": "فيو",
+    "en": "Veo"
+   },
+   "platforms": [
+    "web",
+    "api"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "unknown",
+    "note": {
+     "ar": "الصفحة لا تعرض سعرًا.",
+     "en": "The page lists no price."
+    },
+    "source": "https://deepmind.google/models/veo/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://deepmind.google/models/veo/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "generation"
+   ],
+   "summary": {
+    "ar": "نموذج توليد الفيديو الرائد من جوجل ديب مايند مع صوت أصلي.",
+    "en": "Google DeepMind's leading video generation model with native audio."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "توليد فيديو من نص أو صور",
+     "الحصول على صوت مولّد مع الفيديو",
+     "بناء مشاهد أفلام قصيرة"
+    ],
+    "en": [
+     "Generate video from text or images",
+     "Get audio generated with the video",
+     "Build short film scenes"
+    ]
+   },
+   "use_url": "https://deepmind.google/models/veo/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://deepmind.google/models/veo/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://deepmind.google/models/veo/"
+  },
+  {
    "added_at": "2026-12-19",
    "aliases": [
     "evolvelab veras"
@@ -29808,6 +32517,97 @@
     "status": "url_verified"
    },
    "website": "https://ai-sdk.dev/"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Vertex AI",
+    "Google Cloud Vertex AI",
+    "فيرتكس AI",
+    "منصة فيرتكس"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "dev-tools"
+   ],
+   "company": "Google Cloud",
+   "country": "US",
+   "description": {
+    "ar": "منصة Gemini على جوجل كلاود منصة مفتوحة للبناء بنماذج متقدمة، موثوقة ببياناتك ومحوكمة عبر Google Cloud، وتشمل مجموعة تطوير وكلاء تحفظ التحكم في كل خطوة وأداة وتسليم للوكيل. صفحة المنتج الرسمية هي cloud.google.com/vertex-ai.",
+    "en": "The Gemini platform on Google Cloud is an open platform to build with frontier models, grounded in your data and governed by Google Cloud, including an agent development kit that keeps control of every agent step, tool and handoff. Its product page is cloud.google.com/vertex-ai."
+   },
+   "featured": false,
+   "id": "vertex-ai",
+   "keywords": {
+    "ar": [
+     "Gemini",
+     "وكلاء",
+     "مؤسسات",
+     "منصة"
+    ],
+    "en": [
+     "Gemini",
+     "agents",
+     "enterprise",
+     "platform"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=cloud.google.com&sz=128",
+   "name": {
+    "ar": "منصة Gemini",
+    "en": "Gemini Platform"
+   },
+   "platforms": [
+    "api",
+    "web"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "paid",
+    "note": {
+     "ar": "تعرض Google Cloud أسعارًا بالدولار للمنصة ونماذجها.",
+     "en": "Google Cloud lists USD prices for the platform and its models."
+    },
+    "source": "https://cloud.google.com/vertex-ai"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://cloud.google.com/vertex-ai"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "apis"
+   ],
+   "summary": {
+    "ar": "منصة جوجل كلاود المفتوحة للبناء بالنماذج المتقدمة والوكلاء.",
+    "en": "Google Cloud's open platform for building with frontier models and agents."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "البناء على نماذج متقدمة في Google Cloud",
+     "بناء الوكلاء وإدارتها",
+     "إبقاء البيانات موثوقة ومحوكمة"
+    ],
+    "en": [
+     "Build with frontier models on Google Cloud",
+     "Build and manage agents",
+     "Keep data grounded and governed"
+    ]
+   },
+   "use_url": "https://cloud.google.com/vertex-ai",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://cloud.google.com/vertex-ai",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://cloud.google.com/vertex-ai"
   },
   {
    "added_at": "2026-12-19",
@@ -30063,6 +32863,189 @@
     "status": "needs_review"
    },
    "website": "https://www.vizcom.ai/"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Wan AI",
+    "Wan Video",
+    "Wan 3.0",
+    "وان"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "video"
+   ],
+   "company": "Alibaba",
+   "country": "CN",
+   "description": {
+    "ar": "وان نموذج علي بابا لتوليد الفيديو. ويوصف Wan3.0 بأنه مفتوح المصدر، بمدة أصلية 30 ثانية وواقعية سينمائية وإخراج سمعي بصري غامر وإبداع شامل من مدخلات متعددة، منها ما يصل إلى 20 مرجعًا وقراءة المستندات وصفحات الويب.",
+    "en": "Wan is Alibaba's AI video generation model. Wan3.0 is described as open source, with native 30-second duration, cinematic realism, immersive audiovisual output and omni-creation from multiple inputs, including up to 20 reference assets and parsing of documents and web pages."
+   },
+   "featured": false,
+   "id": "wan",
+   "keywords": {
+    "ar": [
+     "توليد فيديو",
+     "مفتوح المصدر",
+     "إبداع شامل",
+     "مراجع بصرية"
+    ],
+    "en": [
+     "video generation",
+     "open source",
+     "omni-creation",
+     "reference assets"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=wan.video&sz=128",
+   "name": {
+    "ar": "وان",
+    "en": "Wan"
+   },
+   "platforms": [
+    "web",
+    "api"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "open_source",
+    "note": {
+     "ar": "الموقع يصف النموذج بأنه مفتوح المصدر.",
+     "en": "The site labels the model open source."
+    },
+    "source": "https://wan.video/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://wan.video/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "generation"
+   ],
+   "summary": {
+    "ar": "نموذج علي بابا المفتوح لتوليد الفيديو بمقاطع أصلية بطول 30 ثانية.",
+    "en": "Alibaba's open video generation model with native 30-second clips."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "توليد مقاطع بمدة 30 ثانية",
+     "استخدام ما يصل إلى 20 مرجعًا",
+     "قراءة مستندات وصفحات كمدخلات"
+    ],
+    "en": [
+     "Generate 30-second clips",
+     "Use up to 20 reference assets",
+     "Parse documents and web pages as input"
+    ]
+   },
+   "use_url": "https://wan.video/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://wan.video/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://wan.video/"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "Warp Factories",
+    "وورب"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "coding",
+    "dev-tools"
+   ],
+   "company": "Warp",
+   "country": "US",
+   "description": {
+    "ar": "يصف وورب نفسه بأنه منصة بنية تحتية لمصانع البرمجيات: مصانع ككود، وأي نموذج أو إطار عمل، مع تقييمات واختبارات مرجعية وتحسين ذاتي مدمج.",
+    "en": "Warp describes itself as the software factory infrastructure platform: factories as code, any model or harness, with evals, benchmarks and self-improvement built in."
+   },
+   "featured": false,
+   "id": "warp",
+   "keywords": {
+    "ar": [
+     "مصنع برمجيات",
+     "وكلاء",
+     "تقييمات",
+     "بنية تحتية"
+    ],
+    "en": [
+     "software factory",
+     "agents",
+     "evals",
+     "infrastructure"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=www.warp.dev&sz=128",
+   "name": {
+    "ar": "وورب",
+    "en": "Warp"
+   },
+   "platforms": [
+    "desktop",
+    "web",
+    "cli"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "freemium",
+    "note": {
+     "ar": "خطة Start بلا مقابل شهريًا مع تكلفة الاستخدام، والاستدلال بأسعار الـAPI و3.50 دولار لكل ساعة وكيل.",
+     "en": "Start plan is $0 per month plus usage, with inference at API rates and $3.50 per agent hour."
+    },
+    "source": "https://www.warp.dev/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://www.warp.dev/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "assistants",
+    "frameworks"
+   ],
+   "summary": {
+    "ar": "بنية تحتية لبناء وتشغيل مصانع البرمجيات بالوكلاء.",
+    "en": "Infrastructure for building and running software factories with agents."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "تشغيل مصانع برمجيات ذاتية التحسين",
+     "استخدام أي نموذج أو إطار",
+     "قياس عمل الوكلاء وتقييمه"
+    ],
+    "en": [
+     "Run self-improving software factories",
+     "Bring any model or harness",
+     "Benchmark and evaluate agent work"
+    ]
+   },
+   "use_url": "https://www.warp.dev/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://www.warp.dev/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://www.warp.dev/"
   },
   {
    "added_at": "2026-12-19",
@@ -30656,6 +33639,97 @@
     "status": "url_verified"
    },
    "website": "https://www.wordtune.com/"
+  },
+  {
+   "added_at": "2026-12-28",
+   "aliases": [
+    "WrenAI",
+    "Wren",
+    "رين"
+   ],
+   "archive_reason": null,
+   "categories": [
+    "data-analysis"
+   ],
+   "company": "Wren AI",
+   "country": null,
+   "description": {
+    "ar": "رين AI وكيل بيانات محكوم لتوليد ذكاء الأعمال: يسأل فريقك بلغة بسيطة، ويسأل Claude وChatGPT ووكلاؤك عبر MCP، ويحصل الجميع على الإجابة نفسها مبنية على تعريفات أعمال تتحكم فيها أنت.",
+    "en": "Wren AI is a governed GenBI data agent: your team asks in plain language, Claude, ChatGPT and your own agents ask over MCP, and everyone gets the same answer built on business definitions you control."
+   },
+   "featured": false,
+   "id": "wren-ai",
+   "keywords": {
+    "ar": [
+     "نص إلى SQL",
+     "ذكاء أعمال",
+     "وكيل بيانات",
+     "MCP"
+    ],
+    "en": [
+     "text to SQL",
+     "business intelligence",
+     "data agent",
+     "MCP"
+    ]
+   },
+   "last_reviewed": "2026-12-28",
+   "logo_url": "https://www.google.com/s2/favicons?domain=www.getwren.ai&sz=128",
+   "name": {
+    "ar": "رين AI",
+    "en": "Wren AI"
+   },
+   "platforms": [
+    "web",
+    "api"
+   ],
+   "pricing": {
+    "checked_at": "2026-12-28",
+    "confidence": "reported",
+    "free_plan": null,
+    "model": "open_source",
+    "note": {
+     "ar": "الموقع يبرز مشروعها مفتوح المصدر على GitHub.",
+     "en": "The site highlights its open-source project on GitHub."
+    },
+    "source": "https://www.getwren.ai/"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://www.getwren.ai/"
+    }
+   ],
+   "status": "published",
+   "subcategories": [
+    "analysis",
+    "bi"
+   ],
+   "summary": {
+    "ar": "وكيل بيانات محكوم لتوليد ذكاء الأعمال للفرق والوكلاء.",
+    "en": "Governed GenBI data agent for teams and AI agents."
+   },
+   "updated_at": "2026-12-28",
+   "use_cases": {
+    "ar": [
+     "سؤال بياناتك بلغة بسيطة",
+     "الحصول على إجابة واحدة موثوقة للفريق",
+     "تمكين Claude أو ChatGPT من الاستعلام عبر MCP"
+    ],
+    "en": [
+     "Ask your data in plain language",
+     "Get one trusted answer across the team",
+     "Let Claude or ChatGPT query over MCP"
+    ]
+   },
+   "use_url": "https://www.getwren.ai/",
+   "verification": {
+    "checked_at": "2026-12-28",
+    "final_url": "https://www.getwren.ai/",
+    "http_status": 200,
+    "status": "url_verified"
+   },
+   "website": "https://www.getwren.ai/"
   },
   {
    "added_at": "2026-12-19",
